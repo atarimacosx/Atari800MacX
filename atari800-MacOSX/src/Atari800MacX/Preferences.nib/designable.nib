@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="24412" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25098" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
         <deployment version="101202" identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24412"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25098"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -321,7 +321,7 @@
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="182" y="79" width="795" height="469"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="19">
                 <rect key="frame" x="0.0" y="0.0" width="795" height="469"/>
@@ -402,7 +402,7 @@ DQ
                                             <rect key="frame" x="389" y="323" width="162" height="66"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="eLy-96-aMw">
-                                                <rect key="frame" x="4" y="5" width="154" height="44"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="162" height="52"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <matrix verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="296">
@@ -439,7 +439,7 @@ DQ
                                             <rect key="frame" x="553" y="323" width="163" height="65"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="dv0-cw-UUX">
-                                                <rect key="frame" x="4" y="5" width="155" height="43"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="163" height="51"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="310">
@@ -481,7 +481,7 @@ DQ
                                             <rect key="frame" x="43" y="5" width="327" height="153"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="17C-6T-StZ">
-                                                <rect key="frame" x="4" y="5" width="319" height="131"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="327" height="139"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="787">
@@ -662,7 +662,7 @@ DQ
                                             <rect key="frame" x="43" y="292" width="327" height="88"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="3N8-uw-QBS">
-                                                <rect key="frame" x="4" y="5" width="319" height="66"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="327" height="74"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <matrix verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="270">
@@ -703,7 +703,7 @@ DQ
                                             <rect key="frame" x="45" y="214" width="325" height="74"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="JGY-kK-Scg">
-                                                <rect key="frame" x="4" y="5" width="317" height="52"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="325" height="60"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <matrix verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3842">
@@ -770,7 +770,7 @@ DQ
                                             <rect key="frame" x="389" y="256" width="327" height="66"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="rxO-zh-gA3">
-                                                <rect key="frame" x="4" y="5" width="319" height="44"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="327" height="52"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="320">
@@ -842,7 +842,7 @@ DQ
                                             <rect key="frame" x="389" y="5" width="327" height="168"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="j5j-NJ-9Sj">
-                                                <rect key="frame" x="4" y="5" width="319" height="146"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="327" height="154"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3863">
@@ -890,7 +890,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Fr3-Su-Zp0">
-                                                        <rect key="frame" x="14" y="26" width="258" height="18"/>
+                                                        <rect key="frame" x="14" y="34" width="258" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Show Hard Disk Sector on Atari Screen" bezelStyle="regularSquare" imagePosition="left" inset="2" id="ozW-J1-2qa">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -901,7 +901,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9yX-aZ-eEW">
-                                                        <rect key="frame" x="14" y="46" width="236" height="18"/>
+                                                        <rect key="frame" x="14" y="54" width="236" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Show 1200XL LEDs on Atari Screen" bezelStyle="regularSquare" imagePosition="left" inset="2" id="cZC-gL-VKZ">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -912,7 +912,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iCL-Aa-vuI">
-                                                        <rect key="frame" x="14" y="6" width="272" height="18"/>
+                                                        <rect key="frame" x="14" y="14" width="272" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Show CapsLock indicator on Atari Screen" bezelStyle="regularSquare" imagePosition="left" inset="2" id="IgS-f8-yN2">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -971,7 +971,7 @@ DQ
                                             <rect key="frame" x="2" y="202" width="783" height="175"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="oUF-xj-o9C">
-                                                <rect key="frame" x="4" y="5" width="775" height="155"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="783" height="163"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="768">
@@ -1103,7 +1103,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12858">
-                                                        <rect key="frame" x="398" y="100" width="81" height="17"/>
+                                                        <rect key="frame" x="398" y="108" width="81" height="17"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Arrow Keys" id="12900">
                                                             <font key="font" metaFont="system"/>
@@ -1112,7 +1112,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="12860">
-                                                        <rect key="frame" x="473" y="93" width="180" height="26"/>
+                                                        <rect key="frame" x="473" y="101" width="180" height="26"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <popUpButtonCell key="cell" type="push" title="Ctrl + Arrow Keys" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="12863" id="12901">
                                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -1207,7 +1207,7 @@ DQ
                                             <rect key="frame" x="2" y="-3" width="783" height="105"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="wAh-OU-eqb">
-                                                <rect key="frame" x="4" y="5" width="775" height="85"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="783" height="93"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3876">
@@ -1255,7 +1255,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="13274">
-                                                        <rect key="frame" x="36" y="40" width="179" height="26"/>
+                                                        <rect key="frame" x="36" y="48" width="179" height="26"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <popUpButtonCell key="cell" type="push" title="16 Bit Sound Quality" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="13277" id="13275">
                                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -1289,7 +1289,7 @@ DQ
                                             <rect key="frame" x="2" y="142" width="783" height="65"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="QzX-Tj-9gN">
-                                                <rect key="frame" x="4" y="5" width="775" height="45"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="783" height="53"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3880">
@@ -1369,7 +1369,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <matrix verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4759">
-                                                        <rect key="frame" x="417" y="4" width="130" height="38"/>
+                                                        <rect key="frame" x="417" y="12" width="130" height="38"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                                         <size key="cellSize" width="130" height="18"/>
@@ -1398,7 +1398,7 @@ DQ
                                                         </connections>
                                                     </matrix>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4765">
-                                                        <rect key="frame" x="548" y="0.0" width="152" height="22"/>
+                                                        <rect key="frame" x="548" y="8" width="152" height="22"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <popUpButtonCell key="cell" type="push" title="Item 1" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" inset="2" selectedItem="4768" id="12884">
                                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
@@ -1459,7 +1459,7 @@ DQ
                                             <rect key="frame" x="2" y="98" width="783" height="50"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="Sps-0r-Ypz">
-                                                <rect key="frame" x="4" y="5" width="775" height="30"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="783" height="38"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4363">
@@ -1583,11 +1583,11 @@ DQ
                                             <rect key="frame" x="8" y="270" width="467" height="114"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="cOB-XZ-oWo">
-                                                <rect key="frame" x="4" y="5" width="459" height="94"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="467" height="102"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7145">
-                                                        <rect key="frame" x="4" y="19" width="146" height="17"/>
+                                                        <rect key="frame" x="4" y="27" width="146" height="17"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Mosaic Expansion Size" id="13139">
                                                             <font key="font" metaFont="system"/>
@@ -1596,7 +1596,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7147">
-                                                        <rect key="frame" x="11" y="62" width="146" height="17"/>
+                                                        <rect key="frame" x="11" y="70" width="146" height="17"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Axlon Expansion Size" id="13140">
                                                             <font key="font" metaFont="system"/>
@@ -1954,11 +1954,11 @@ DQ
                                             <rect key="frame" x="483" y="270" width="291" height="114"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="3TP-6d-Jpd">
-                                                <rect key="frame" x="4" y="5" width="283" height="94"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="291" height="102"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GCk-6n-URz">
-                                                        <rect key="frame" x="8" y="68" width="114" height="18"/>
+                                                        <rect key="frame" x="8" y="76" width="114" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Enable NetSIO" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="2Zs-e0-m5d">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -1969,7 +1969,7 @@ DQ
                                                         </connections>
                                                     </button>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6LS-it-RBE">
-                                                        <rect key="frame" x="44" y="24" width="96" height="24"/>
+                                                        <rect key="frame" x="44" y="32" width="96" height="24"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" title="9997" drawsBackground="YES" id="6iB-qO-mdf">
                                                             <font key="font" metaFont="system"/>
@@ -1978,7 +1978,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jBl-8T-fAC">
-                                                        <rect key="frame" x="8" y="28" width="30" height="16"/>
+                                                        <rect key="frame" x="8" y="36" width="30" height="16"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Port" id="I53-aU-ijo">
                                                             <font key="font" metaFont="system"/>
@@ -1987,7 +1987,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hwk-rj-Oei">
-                                                        <rect key="frame" x="57" y="4" width="96" height="16"/>
+                                                        <rect key="frame" x="57" y="12" width="96" height="16"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Not Connected" id="cT3-qN-ySh">
                                                             <font key="font" metaFont="system"/>
@@ -1996,7 +1996,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="oHw-bw-19l">
-                                                        <rect key="frame" x="8" y="4" width="43" height="16"/>
+                                                        <rect key="frame" x="8" y="12" width="43" height="16"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Status" id="rga-Iz-EUa">
                                                             <font key="font" metaFont="system"/>
@@ -2005,7 +2005,7 @@ DQ
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="0fe-On-LsG">
-                                                        <rect key="frame" x="29" y="53" width="247" height="14"/>
+                                                        <rect key="frame" x="29" y="61" width="247" height="14"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="Connect to FujiNet-PC or other virtual devices" id="sUX-c9-9R1">
                                                             <font key="font" metaFont="smallSystem"/>
@@ -4545,9 +4545,9 @@ Command Path for Hx: Devices
                             <tabViewItem label="Directories" identifier="2" id="351">
                                 <view key="view" id="352">
                                     <rect key="frame" x="10" y="33" width="791" height="390"/>
-                                    <autoresizingMask key="autoresizingMask"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <subviews>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="381">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="381">
                                             <rect key="frame" x="74" y="131" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" id="12966">
@@ -4558,7 +4558,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="382">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="382">
                                             <rect key="frame" x="599" y="242" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12967">
@@ -4569,7 +4569,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseCartDir:" target="-2" id="462"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="383">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="383">
                                             <rect key="frame" x="74" y="171" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Atari EXE Files Dir" id="12968">
@@ -4578,7 +4578,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="384">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="384">
                                             <rect key="frame" x="226" y="322" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12969">
@@ -4590,7 +4590,7 @@ Command Path for Hx: Devices
                                                 <action selector="miscChanged:" target="-2" id="429"/>
                                             </connections>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="385">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="385">
                                             <rect key="frame" x="599" y="319" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12970">
@@ -4601,7 +4601,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseDiskDir:" target="-2" id="461"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="386">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="386">
                                             <rect key="frame" x="226" y="125" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12971">
@@ -4613,7 +4613,7 @@ Command Path for Hx: Devices
                                                 <action selector="miscChanged:" target="-2" id="432"/>
                                             </connections>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="387">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="387">
                                             <rect key="frame" x="599" y="162" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12972">
@@ -4624,7 +4624,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseExeDir:" target="-2" id="463"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="388">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="388">
                                             <rect key="frame" x="74" y="328" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Disk Image Dir" id="12973">
@@ -4633,7 +4633,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="389">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="389">
                                             <rect key="frame" x="74" y="251" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Cartridge Image Dir Directory" id="12974">
@@ -4642,7 +4642,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="390">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="390">
                                             <rect key="frame" x="226" y="165" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12975">
@@ -4654,7 +4654,7 @@ Command Path for Hx: Devices
                                                 <action selector="miscChanged:" target="-2" id="431"/>
                                             </connections>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="391">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="391">
                                             <rect key="frame" x="226" y="245" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12976">
@@ -4666,7 +4666,7 @@ Command Path for Hx: Devices
                                                 <action selector="miscChanged:" target="-2" id="430"/>
                                             </connections>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="392">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="392">
                                             <rect key="frame" x="599" y="121" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12977">
@@ -4677,7 +4677,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseStateDir:" target="-2" id="464"/>
                                             </connections>
                                         </button>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="668">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="668">
                                             <rect key="frame" x="599" y="202" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12978">
@@ -4688,7 +4688,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseCassDir:" target="-2" id="673"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="669">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="669">
                                             <rect key="frame" x="74" y="211" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Cassette Image Dir Directory" id="12979">
@@ -4697,7 +4697,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="670">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="670">
                                             <rect key="frame" x="226" y="205" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12980">
@@ -4709,7 +4709,7 @@ Command Path for Hx: Devices
                                                 <action selector="miscChanged:" target="-2" id="672"/>
                                             </connections>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="3611">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3611">
                                             <rect key="frame" x="226" y="284" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12981">
@@ -4718,7 +4718,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="3612">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3612">
                                             <rect key="frame" x="599" y="281" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12982">
@@ -4729,7 +4729,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseDiskSetDir:" target="-2" id="3615"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="3613">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3613">
                                             <rect key="frame" x="74" y="290" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Disk Set Dir" id="12983">
@@ -4738,7 +4738,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="3925">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3925">
                                             <rect key="frame" x="74" y="92" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Screen Capture Dir" id="12984">
@@ -4747,7 +4747,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="3926">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3926">
                                             <rect key="frame" x="226" y="86" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12985">
@@ -4756,7 +4756,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="3927">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3927">
                                             <rect key="frame" x="599" y="83" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12986">
@@ -4767,7 +4767,7 @@ Command Path for Hx: Devices
                                                 <action selector="browseImage:" target="-2" id="3929"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="4230">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4230">
                                             <rect key="frame" x="74" y="55" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Printer Output Dir" id="12987">
@@ -4776,7 +4776,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="4231">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4231">
                                             <rect key="frame" x="226" y="49" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12988">
@@ -4785,7 +4785,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="4232">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4232">
                                             <rect key="frame" x="599" y="46" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12989">
@@ -4796,7 +4796,7 @@ Command Path for Hx: Devices
                                                 <action selector="browsePrint:" target="-2" id="4234"/>
                                             </connections>
                                         </button>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="11229">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11229">
                                             <rect key="frame" x="74" y="17" width="147" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Config File Dir" id="12990">
@@ -4805,7 +4805,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="11230">
+                                        <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11230">
                                             <rect key="frame" x="226" y="11" width="366" height="30"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="12991">
@@ -4814,7 +4814,7 @@ Command Path for Hx: Devices
                                                 <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                             </textFieldCell>
                                         </textField>
-                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="11231">
+                                        <button imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="11231">
                                             <rect key="frame" x="599" y="8" width="84" height="32"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <buttonCell key="cell" type="push" title="Select" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="12992">
@@ -4837,7 +4837,7 @@ Command Path for Hx: Devices
                                             <rect key="frame" x="26" y="223" width="732" height="157"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="pHP-ki-b67">
-                                                <rect key="frame" x="4" y="5" width="724" height="135"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="732" height="143"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="679">
@@ -5112,7 +5112,7 @@ Command Path for Hx: Devices
                                             <rect key="frame" x="26" y="53" width="572" height="169"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="W4X-90-51H">
-                                                <rect key="frame" x="4" y="5" width="564" height="147"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="572" height="155"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="715">
@@ -5356,7 +5356,7 @@ Command Path for Hx: Devices
                                                         </textFieldCell>
                                                     </textField>
                                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qav-7L-VF7">
-                                                        <rect key="frame" x="268" y="0.0" width="98" height="18"/>
+                                                        <rect key="frame" x="268" y="8" width="98" height="18"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                                         <buttonCell key="cell" type="check" title="Invert Y Axis" bezelStyle="regularSquare" imagePosition="left" inset="2" id="k87-Nx-F7s">
                                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -5374,7 +5374,7 @@ Command Path for Hx: Devices
                                             <rect key="frame" x="26" y="9" width="732" height="42"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="SBs-Q7-aKb">
-                                                <rect key="frame" x="4" y="5" width="724" height="20"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="732" height="28"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1171">
@@ -5407,7 +5407,7 @@ Command Path for Hx: Devices
                                             <rect key="frame" x="600" y="55" width="158" height="164"/>
                                             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                             <view key="contentView" id="Dwd-XL-6Lz">
-                                                <rect key="frame" x="4" y="5" width="150" height="144"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="158" height="152"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <button imageHugsTitle="YES" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6300">
@@ -5461,14 +5461,14 @@ Command Path for Hx: Devices
                                             <rect key="frame" x="20" y="190" width="747" height="184"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="My3-oD-Mkc">
-                                                <rect key="frame" x="4" y="5" width="739" height="162"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="747" height="170"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <box fixedFrame="YES" title="Assignment:" translatesAutoresizingMaskIntoConstraints="NO" id="1176">
                                                         <rect key="frame" x="6" y="12" width="378" height="116"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <view key="contentView" id="gAx-6X-2Hu">
-                                                            <rect key="frame" x="4" y="5" width="370" height="94"/>
+                                                            <rect key="frame" x="0.0" y="0.0" width="378" height="102"/>
                                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                             <subviews>
                                                                 <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="933">
@@ -5672,7 +5672,7 @@ Assignment
                                             <rect key="frame" x="20" y="14" width="747" height="172"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <view key="contentView" id="kz5-fP-4bU">
-                                                <rect key="frame" x="4" y="5" width="739" height="150"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="747" height="158"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3672">
@@ -5748,7 +5748,7 @@ Assignment
                                                         </connections>
                                                     </popUpButton>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3692">
-                                                        <rect key="frame" x="534" y="105" width="128" height="26"/>
+                                                        <rect key="frame" x="614" y="105" width="128" height="26"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <popUpButtonCell key="cell" type="push" title="Standard" bezelStyle="rounded" alignment="left" lineBreakMode="clipping" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="3693" id="13084">
                                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -5761,7 +5761,7 @@ Assignment
                                                         </popUpButtonCell>
                                                     </popUpButton>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3723">
-                                                        <rect key="frame" x="534" y="73" width="128" height="26"/>
+                                                        <rect key="frame" x="614" y="73" width="128" height="26"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <popUpButtonCell key="cell" type="push" title="Standard" bezelStyle="rounded" alignment="left" lineBreakMode="clipping" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="3725" id="13085">
                                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -5774,7 +5774,7 @@ Assignment
                                                         </popUpButtonCell>
                                                     </popUpButton>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3726">
-                                                        <rect key="frame" x="534" y="41" width="128" height="26"/>
+                                                        <rect key="frame" x="614" y="41" width="128" height="26"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <popUpButtonCell key="cell" type="push" title="Standard" bezelStyle="rounded" alignment="left" lineBreakMode="clipping" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="3728" id="13086">
                                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -5787,7 +5787,7 @@ Assignment
                                                         </popUpButtonCell>
                                                     </popUpButton>
                                                     <popUpButton imageHugsTitle="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3729">
-                                                        <rect key="frame" x="534" y="9" width="128" height="26"/>
+                                                        <rect key="frame" x="614" y="9" width="128" height="26"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <popUpButtonCell key="cell" type="push" title="Standard" bezelStyle="rounded" alignment="left" lineBreakMode="clipping" state="on" borderStyle="borderAndBezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="3731" id="13087">
                                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -5853,7 +5853,7 @@ Assignment
                                                         </textFieldCell>
                                                     </textField>
                                                     <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3737">
-                                                        <rect key="frame" x="532" y="136" width="150" height="17"/>
+                                                        <rect key="frame" x="612" y="136" width="150" height="17"/>
                                                         <autoresizingMask key="autoresizingMask"/>
                                                         <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" id="13093">
                                                             <font key="font" metaFont="system"/>
@@ -5874,6 +5874,11 @@ Assignment
                                                                     <menuItem title="Stick 1" state="on" id="3790"/>
                                                                     <menuItem title="Stick 2" id="3789"/>
                                                                     <menuItem title="Stick 3" id="4303"/>
+                                                                    <menuItem title="Stick 4" id="4he-Q6-qc6"/>
+                                                                    <menuItem title="Stick 5" id="iEj-Rc-L2b"/>
+                                                                    <menuItem title="Stick 6" id="PjA-KI-sJ4"/>
+                                                                    <menuItem title="Stick 7" id="y35-G7-aZG"/>
+                                                                    <menuItem title="Stick 8" id="9qi-Tr-F7N"/>
                                                                     <menuItem title="MultiStick" id="10826"/>
                                                                 </items>
                                                             </menu>
@@ -5904,6 +5909,13 @@ Assignment
                                                                     <menuItem title="Stick 1" state="on" id="3794"/>
                                                                     <menuItem title="Stick 2" id="3795"/>
                                                                     <menuItem title="Stick 3" id="4304"/>
+                                                                    <menuItem title="Stick 4" keyEquivalent="" id="gNK-GS-3RO">
+                                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                                    </menuItem>
+                                                                    <menuItem title="Stick 5" id="gLc-sz-hHG"/>
+                                                                    <menuItem title="Stick 6" id="guf-G0-C0w"/>
+                                                                    <menuItem title="Stick 7" id="LiX-Rh-hms"/>
+                                                                    <menuItem title="Stick 8" id="ehi-cH-1Kl"/>
                                                                     <menuItem title="MultiStick" id="10827"/>
                                                                 </items>
                                                             </menu>
@@ -5923,6 +5935,11 @@ Assignment
                                                                     <menuItem title="Stick 1" state="on" id="3796"/>
                                                                     <menuItem title="Stick 2" id="3797"/>
                                                                     <menuItem title="Stick 3" id="4305"/>
+                                                                    <menuItem title="Stick 4" id="nZM-CG-9SG"/>
+                                                                    <menuItem title="Stick 5" id="30D-79-TZS"/>
+                                                                    <menuItem title="Stick 6" id="lea-WX-afv"/>
+                                                                    <menuItem title="Stick 7" id="6Oe-bc-hen"/>
+                                                                    <menuItem title="Stick 8" id="fzs-7v-iFF"/>
                                                                     <menuItem title="MultiStick" id="10828"/>
                                                                 </items>
                                                             </menu>
@@ -5942,6 +5959,16 @@ Assignment
                                                                     <menuItem title="Stick 1" state="on" id="3800"/>
                                                                     <menuItem title="Stick 2" id="3802"/>
                                                                     <menuItem title="Stick 3" id="4306"/>
+                                                                    <menuItem title="Stick 4" id="X6i-ew-aY8">
+                                                                        <string key="keyEquivalent" base64-UTF8="YES">
+CA
+</string>
+                                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                                    </menuItem>
+                                                                    <menuItem title="Stick 5" id="WSA-wS-B2r"/>
+                                                                    <menuItem title="Stick 6" id="XqI-B8-sSH"/>
+                                                                    <menuItem title="Stick 7" id="lPu-3r-Irc"/>
+                                                                    <menuItem title="Stick 8" id="BGM-xN-cot"/>
                                                                     <menuItem title="MultiStick" id="10829"/>
                                                                 </items>
                                                             </menu>
@@ -6005,7 +6032,7 @@ Assignment
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="213" y="212" width="379" height="447"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="1062">
                 <rect key="frame" x="0.0" y="0.0" width="379" height="447"/>
@@ -6564,7 +6591,7 @@ Assignment
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="320" y="201" width="386" height="122"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="1128">
                 <rect key="frame" x="0.0" y="0.0" width="386" height="122"/>
@@ -6617,7 +6644,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="90" y="168" width="386" height="122"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="1135">
                 <rect key="frame" x="0.0" y="0.0" width="386" height="122"/>
@@ -6659,7 +6686,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="287" y="230" width="720" height="421"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="1190">
                 <rect key="frame" x="0.0" y="0.0" width="720" height="421"/>
@@ -7720,7 +7747,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="167" y="392" width="720" height="421"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="3449">
                 <rect key="frame" x="0.0" y="0.0" width="720" height="421"/>
@@ -8784,7 +8811,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="90" y="168" width="478" height="295"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="W5O-IV-EP4">
                 <rect key="frame" x="0.0" y="0.0" width="478" height="295"/>
@@ -8938,7 +8965,7 @@ DQ
             <windowStyleMask key="styleMask" titled="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="320" y="201" width="546" height="243"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="944"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1512" height="948"/>
             <value key="minSize" type="size" width="81" height="2"/>
             <view key="contentView" id="uJn-1k-cbf">
                 <rect key="frame" x="0.0" y="0.0" width="546" height="243"/>
