@@ -1324,17 +1324,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick1NumPulldown itemAtIndex:7] setTitle:@"Stick 8"];
                 [[joystick1NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick1NumPulldown setEnabled:YES];
-                if (joystick0_nsticks == 0) {
-                    [[joystick1NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick1NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick0_nsticks >= 1) {
                     [[joystick1NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1361,6 +1359,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick0_nsticks >= 8) {
                     [[joystick1NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick0_nsticks < [joystick1NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick1NumPulldown  selectItemAtIndex:joystick0_nsticks-1];
+                }
                 break;
             case 1:
                 [joystick1InvertPulldown setEnabled:NO];
@@ -1374,17 +1375,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick1NumPulldown itemAtIndex:7] setTitle:@"Hat 8"];
                 [[joystick1NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick1NumPulldown setEnabled:YES];
-                if (joystick0_nhats == 0) {
-                    [[joystick1NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick1NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick0_nhats >= 1) {
                     [[joystick1NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick1NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1411,6 +1410,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick0_nhats >= 8) {
                     [[joystick1NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick0_nhats < [joystick1NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick1NumPulldown  selectItemAtIndex:joystick0_nhats-1];
+                }
                 break;
            case 2:
                 [joystick1InvertPulldown setEnabled:NO];
@@ -1467,17 +1469,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick2NumPulldown itemAtIndex:7] setTitle:@"Stick 8"];
                 [[joystick2NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick2NumPulldown setEnabled:YES];
-                if (joystick1_nsticks == 0) {
-                    [[joystick2NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick2NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick1_nsticks >= 1) {
                     [[joystick2NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1505,6 +1505,9 @@ static Preferences *sharedInstance = nil;
                     [[joystick2NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
                 break;
+                if (joystick1_nsticks < [joystick2NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick2NumPulldown  selectItemAtIndex:joystick1_nsticks-1];
+                }
             case 1:
                 [joystick2InvertPulldown setEnabled:NO];
                 [[joystick2NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
@@ -1517,17 +1520,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick2NumPulldown itemAtIndex:7] setTitle:@"Hat 8"];
                 [[joystick2NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick2NumPulldown setEnabled:YES];
-                if (joystick1_nhats == 0) {
-                    [[joystick2NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick2NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick1_nhats >= 1) {
                     [[joystick2NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick2NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1554,6 +1555,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick1_nhats >= 8) {
                     [[joystick2NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick1_nhats < [joystick2NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick2NumPulldown  selectItemAtIndex:joystick1_nhats-1];
+                }
                 break;
             case 2:
                 [joystick2InvertPulldown setEnabled:NO];
@@ -1610,17 +1614,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick3NumPulldown itemAtIndex:7] setTitle:@"Stick 8"];
                 [[joystick3NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick3NumPulldown setEnabled:YES];
-                if (joystick2_nsticks == 0) {
-                    [[joystick3NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick3NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick2_nsticks >= 1) {
                     [[joystick3NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1647,7 +1649,10 @@ static Preferences *sharedInstance = nil;
                 if (joystick2_nsticks >= 8) {
                     [[joystick3NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
-                break;
+                if (joystick2_nsticks < [joystick3NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick3NumPulldown  selectItemAtIndex:joystick2_nsticks-1];
+                }
+               break;
             case 1:
                 [joystick3InvertPulldown setEnabled:NO];
                 [[joystick3NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
@@ -1660,17 +1665,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick3NumPulldown itemAtIndex:7] setTitle:@"Hat 8"];
                 [[joystick3NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick3NumPulldown setEnabled:YES];
-                if (joystick2_nhats == 0) {
-                    [[joystick3NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick3NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick2_nhats >= 1) {
                     [[joystick3NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick3NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1697,6 +1700,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick2_nhats >= 8) {
                     [[joystick3NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick2_nhats < [joystick3NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick3NumPulldown  selectItemAtIndex:joystick2_nhats-1];
+                }
                 break;
             case 2:
                 [joystick3InvertPulldown setEnabled:NO];
@@ -1753,17 +1759,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick4NumPulldown itemAtIndex:7] setTitle:@"Stick 8"];
                 [[joystick4NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick4NumPulldown setEnabled:YES];
-                if (joystick0_nsticks == 0) {
-                    [[joystick4NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick4NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick3_nsticks >= 1) {
                     [[joystick4NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1790,6 +1794,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick3_nsticks >= 8) {
                     [[joystick4NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick3_nsticks < [joystick4NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick4NumPulldown  selectItemAtIndex:joystick3_nsticks-1];
+                }
                 break;
             case 1:
                 [joystick4InvertPulldown setEnabled:NO];
@@ -1803,17 +1810,15 @@ static Preferences *sharedInstance = nil;
                 [[joystick4NumPulldown itemAtIndex:7] setTitle:@"Hat 8"];
                 [[joystick4NumPulldown itemAtIndex:8] setTitle:@"MultiStick"];
                 [joystick4NumPulldown setEnabled:YES];
-                if (joystick3_nhats == 0) {
-                    [[joystick4NumPulldown itemAtIndex:0] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:1] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:2] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:3] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:4] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:5] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:6] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:7] setEnabled:NO];
-                    [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
-                }
+                [[joystick4NumPulldown itemAtIndex:0] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:1] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:2] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:3] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:4] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:5] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:6] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:7] setEnabled:NO];
+                [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
                 if (joystick3_nhats >= 1) {
                     [[joystick4NumPulldown itemAtIndex:0] setEnabled:YES];
                     [[joystick4NumPulldown itemAtIndex:8] setEnabled:NO];
@@ -1840,6 +1845,9 @@ static Preferences *sharedInstance = nil;
                 if (joystick3_nhats >= 8) {
                     [[joystick4NumPulldown itemAtIndex:7] setEnabled:YES];
                     }
+                if (joystick3_nhats < [joystick4NumPulldown indexOfSelectedItem] + 1) {
+                    [joystick4NumPulldown  selectItemAtIndex:joystick3_nhats-1];
+                }
                 break;
            case 2:
                 [joystick4InvertPulldown setEnabled:NO];
