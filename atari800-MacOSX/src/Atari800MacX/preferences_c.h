@@ -145,6 +145,10 @@ typedef struct ATARI800MACX_PREF {
                 int joystick2Type;
                 int joystick3Type;
                 int joystick4Type;
+                int joystick1Invert;
+                int joystick2Invert;
+                int joystick3Invert;
+                int joystick4Invert;
                 int joystick1Num;
                 int joystick2Num;
                 int joystick3Num;

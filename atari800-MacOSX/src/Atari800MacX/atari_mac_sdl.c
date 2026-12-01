@@ -450,6 +450,10 @@ int joystick0TypePref = JOY_TYPE_HAT;
 int joystick1TypePref = JOY_TYPE_HAT;
 int joystick2TypePref = JOY_TYPE_HAT;
 int joystick3TypePref = JOY_TYPE_HAT;
+int joystick0InvertPref = 0;
+int joystick1InvertPref = 0;
+int joystick2InvertPref = 0;
+int joystick3InvertPref = 0;
 int joystickType0, joystickType1;
 int joystickType2, joystickType3;
 int joystick0Num, joystick1Num;
@@ -3298,13 +3302,29 @@ UBYTE convert_SDL_to_Pot5200(SWORD axis)
 *  get_SDL_joystick_state - Return the states of one of the Attached HID 
 *     joysticks.
 *-----------------------------------------------------------------------------*/
-int get_SDL_joystick_state(SDL_Joystick *joystick, int stickNum, int *x_pot, int *y_pot)
+int get_SDL_joystick_state(SDL_Joystick *joystick, int stickNum, int *x_pot, int *y_pot, int invert)
 {
     int x;
     int y;
 
     x = SDL_JoystickGetAxis(joystick, stickNum*2);
     y = SDL_JoystickGetAxis(joystick, stickNum*2+1);
+    
+    switch(invert) {
+        case 0:
+        default:
+            break;
+        case 1:
+            x = -x;
+            break;
+        case 2:
+            y = -y;
+            break;
+        case 3:
+            x = -x;
+            y = -y;
+            break;
+    }
 
     if (Atari800_machine_type == Atari800_MACHINE_5200) {
         *x_pot = convert_SDL_to_Pot5200(x);
@@ -3561,11 +3581,11 @@ void SDL_Atari_PORT(Uint8 * s0, Uint8 * s1, Uint8 *s2, Uint8 *s3)
                 if (joystickType0 == JOY_TYPE_STICK) {
 					if (joystick0Num == 9999) {
 						stick[i] = get_SDL_joystick_state(joystick0, joy0_multi_num, 
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick0InvertPref);
 						joy0_multi_num = (joy0_multi_num + 1) % joystick0_nsticks;
 					} else {
 						stick[i] = get_SDL_joystick_state(joystick0, joystick0Num, 
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick0InvertPref);
 						}
 				}
                 else if (joystickType0 == JOY_TYPE_HAT) {
@@ -3583,11 +3603,11 @@ void SDL_Atari_PORT(Uint8 * s0, Uint8 * s1, Uint8 *s2, Uint8 *s3)
                 if (joystickType1 == JOY_TYPE_STICK) {
 					if (joystick1Num == 9999) {
 						stick[i] = get_SDL_joystick_state(joystick1, joystick1Num, 
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick1InvertPref);
 						joy1_multi_num = (joy1_multi_num + 1) % joystick1_nhats;
 					} else {
 						stick[i] = get_SDL_joystick_state(joystick1, joy1_multi_num, 
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick1InvertPref);
 						}
 				}
                 else if (joystickType1 == JOY_TYPE_HAT) {
@@ -3605,11 +3625,11 @@ void SDL_Atari_PORT(Uint8 * s0, Uint8 * s1, Uint8 *s2, Uint8 *s3)
 				if (joystickType2 == JOY_TYPE_STICK) {
 					if (joystick2Num == 9999) {
 						stick[i] = get_SDL_joystick_state(joystick2, joy2_multi_num,
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick2InvertPref);
 						joy2_multi_num = (joy2_multi_num + 1) % joystick2_nsticks;
 					} else {
 						stick[i] = get_SDL_joystick_state(joystick2, joystick2Num,
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick2InvertPref);
 						}
 				}
                 else if (joystickType2 == JOY_TYPE_HAT) {
@@ -3627,11 +3647,11 @@ void SDL_Atari_PORT(Uint8 * s0, Uint8 * s1, Uint8 *s2, Uint8 *s3)
 				if (joystickType3 == JOY_TYPE_STICK) {
 					if (joystick3Num == 9999) {
 						stick[i] = get_SDL_joystick_state(joystick3, joy0_multi_num,
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick3InvertPref);
 						joy3_multi_num = (joy3_multi_num + 1) % joystick3_nhats;
 					} else {
 						stick[i] = get_SDL_joystick_state(joystick3, joystick3Num,
-														  &joy_x_pot[i], &joy_y_pot[i]);
+														  &joy_x_pot[i], &joy_y_pot[i], joystick3InvertPref);
 					}
 				}
                 else if (joystickType3 == JOY_TYPE_HAT) {

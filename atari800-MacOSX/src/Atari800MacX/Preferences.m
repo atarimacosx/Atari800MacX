@@ -512,8 +512,12 @@ static NSDictionary *defaultValues() {
                 [NSNumber numberWithInt:0], Joystick2Autofire, 
                 [NSNumber numberWithInt:0], Joystick3Autofire, 
                 [NSNumber numberWithInt:0], Joystick4Autofire, 
-                [NSNumber numberWithInt:0], MouseDevice, 
-                [NSNumber numberWithInt:3], MouseSpeed, 
+                [NSNumber numberWithInt:0], Joystick1Invert,
+                [NSNumber numberWithInt:0], Joystick2Invert,
+                [NSNumber numberWithInt:0], Joystick3Invert,
+                [NSNumber numberWithInt:0], Joystick4Invert,
+                [NSNumber numberWithInt:0], MouseDevice,
+                [NSNumber numberWithInt:3], MouseSpeed,
                 [NSNumber numberWithInt:0], MouseMinVal, 
                 [NSNumber numberWithInt:228], MouseMaxVal, 
                 [NSNumber numberWithInt:0], MouseHOffset, 
@@ -552,6 +556,10 @@ static NSDictionary *defaultValues() {
                 [NSNumber numberWithInt:0], Joystick2Num,
                 [NSNumber numberWithInt:0], Joystick3Num,
                 [NSNumber numberWithInt:0], Joystick4Num,
+                [NSNumber numberWithInt:0], Joystick1Invert,
+                [NSNumber numberWithInt:0], Joystick2Invert,
+                [NSNumber numberWithInt:0], Joystick3Invert,
+                [NSNumber numberWithInt:0], Joystick4Invert,
                 [NSNumber numberWithBool:NO], CX85Enabled,
                 [NSNumber numberWithInt:1], CX85Port,
                 [NSNumber numberWithInt:0], PaddlesXAxisOnly,
@@ -849,15 +857,19 @@ static Preferences *sharedInstance = nil;
     [[joystick1TypePulldown menu] setAutoenablesItems:NO];
     [[joystick1NumPulldown menu] setAutoenablesItems:NO];
     [[joystick1Pulldown menu] setAutoenablesItems:NO];
+    [[joystick1InvertPulldown menu] setAutoenablesItems:NO];
     [[joystick2TypePulldown menu] setAutoenablesItems:NO];
     [[joystick2Pulldown menu] setAutoenablesItems:NO];
+    [[joystick2InvertPulldown menu] setAutoenablesItems:NO];
     [[joystick2NumPulldown menu] setAutoenablesItems:NO];
     [[joystick3TypePulldown menu] setAutoenablesItems:NO];
     [[joystick3NumPulldown menu] setAutoenablesItems:NO];
     [[joystick3Pulldown menu] setAutoenablesItems:NO];
+    [[joystick3InvertPulldown menu] setAutoenablesItems:NO];
     [[joystick4TypePulldown menu] setAutoenablesItems:NO];
     [[joystick4NumPulldown menu] setAutoenablesItems:NO];
     [[joystick4Pulldown menu] setAutoenablesItems:NO];
+    [[joystick4InvertPulldown menu] setAutoenablesItems:NO];
 
     theTopTimer = [NSTimer timerWithTimeInterval: 0.1
                                       target: self
@@ -1153,6 +1165,10 @@ static Preferences *sharedInstance = nil;
     [joystick2TypePulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick2Type] intValue]];
     [joystick3TypePulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick3Type] intValue]];
     [joystick4TypePulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick4Type] intValue]];
+    [joystick1InvertPulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick1Invert] intValue]];
+    [joystick2InvertPulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick2Invert] intValue]];
+    [joystick3InvertPulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick3Invert] intValue]];
+    [joystick4InvertPulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick4Invert] intValue]];
     [self updateJoyNumMenus];
 	if ([[displayedValues objectForKey:Joystick1MultiMode] boolValue] == NO)
 		[joystick1NumPulldown  selectItemAtIndex:[[displayedValues objectForKey:Joystick1Num] intValue]];
@@ -1270,6 +1286,7 @@ static Preferences *sharedInstance = nil;
 - (void)updateJoyNumMenus {
     if (joystick0 == NULL) {
         [joystick1TypePulldown setEnabled:NO];
+        [joystick1InvertPulldown setEnabled:NO];
         [joystick1NumPulldown setEnabled:NO];
         [gamepad1ConfigPulldown setEnabled:NO];
         [gamepad1IdentifyButton setEnabled:NO];
@@ -1296,6 +1313,7 @@ static Preferences *sharedInstance = nil;
         switch([[displayedValues objectForKey:Joystick1Type] intValue])
         {
             case 0:
+                [joystick1InvertPulldown setEnabled:YES];
                 [[joystick1NumPulldown itemAtIndex:0] setTitle:@"Stick 1"];
                 [[joystick1NumPulldown itemAtIndex:1] setTitle:@"Stick 2"];
                 [[joystick1NumPulldown itemAtIndex:2] setTitle:@"Stick 3"];
@@ -1345,6 +1363,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 1:
+                [joystick1InvertPulldown setEnabled:NO];
                 [[joystick1NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
                 [[joystick1NumPulldown itemAtIndex:1] setTitle:@"Hat 2"];
                 [[joystick1NumPulldown itemAtIndex:2] setTitle:@"Hat 3"];
@@ -1394,6 +1413,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
            case 2:
+                [joystick1InvertPulldown setEnabled:NO];
                 [[joystick1NumPulldown itemAtIndex:0] setTitle:@"-----"];
                 [[joystick1NumPulldown itemAtIndex:1] setTitle:@"-----"];
                 [[joystick1NumPulldown itemAtIndex:2] setTitle:@"-----"];
@@ -1409,6 +1429,7 @@ static Preferences *sharedInstance = nil;
     }
     if (joystick1 == NULL) {
         [joystick2TypePulldown setEnabled:NO];
+        [joystick2InvertPulldown setEnabled:NO];
         [joystick2NumPulldown setEnabled:NO];
         [gamepad2ConfigPulldown setEnabled:NO];
         [gamepad2IdentifyButton setEnabled:NO];
@@ -1435,6 +1456,7 @@ static Preferences *sharedInstance = nil;
         switch([[displayedValues objectForKey:Joystick2Type] intValue])
         {
             case 0:
+                [joystick2InvertPulldown setEnabled:YES];
                 [[joystick2NumPulldown itemAtIndex:0] setTitle:@"Stick 1"];
                 [[joystick2NumPulldown itemAtIndex:1] setTitle:@"Stick 2"];
                 [[joystick2NumPulldown itemAtIndex:2] setTitle:@"Stick 3"];
@@ -1484,6 +1506,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 1:
+                [joystick2InvertPulldown setEnabled:NO];
                 [[joystick2NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
                 [[joystick2NumPulldown itemAtIndex:1] setTitle:@"Hat 2"];
                 [[joystick2NumPulldown itemAtIndex:2] setTitle:@"Hat 3"];
@@ -1533,6 +1556,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 2:
+                [joystick2InvertPulldown setEnabled:NO];
                 [[joystick2NumPulldown itemAtIndex:0] setTitle:@"-----"];
                 [[joystick2NumPulldown itemAtIndex:1] setTitle:@"-----"];
                 [[joystick2NumPulldown itemAtIndex:2] setTitle:@"-----"];
@@ -1549,6 +1573,7 @@ static Preferences *sharedInstance = nil;
     if (joystick2 == NULL) {
         [joystick3TypePulldown setEnabled:NO];
         [joystick3NumPulldown setEnabled:NO];
+        [joystick3InvertPulldown setEnabled:NO];
         [gamepad3ConfigPulldown setEnabled:NO];
         [gamepad3IdentifyButton setEnabled:NO];
         [[joystick1Pulldown itemAtIndex:5] setEnabled:NO];
@@ -1574,6 +1599,7 @@ static Preferences *sharedInstance = nil;
         switch([[displayedValues objectForKey:Joystick3Type] intValue])
         {
             case 0:
+                [joystick3InvertPulldown setEnabled:YES];
                 [[joystick3NumPulldown itemAtIndex:0] setTitle:@"Stick 1"];
                 [[joystick3NumPulldown itemAtIndex:1] setTitle:@"Stick 2"];
                 [[joystick3NumPulldown itemAtIndex:2] setTitle:@"Stick 3"];
@@ -1623,6 +1649,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 1:
+                [joystick3InvertPulldown setEnabled:NO];
                 [[joystick3NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
                 [[joystick3NumPulldown itemAtIndex:1] setTitle:@"Hat 2"];
                 [[joystick3NumPulldown itemAtIndex:2] setTitle:@"Hat 3"];
@@ -1672,6 +1699,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 2:
+                [joystick3InvertPulldown setEnabled:NO];
                 [[joystick3NumPulldown itemAtIndex:0] setTitle:@"-----"];
                 [[joystick3NumPulldown itemAtIndex:1] setTitle:@"-----"];
                 [[joystick3NumPulldown itemAtIndex:2] setTitle:@"-----"];
@@ -1688,6 +1716,7 @@ static Preferences *sharedInstance = nil;
     if (joystick3 == NULL) {
         [joystick4TypePulldown setEnabled:NO];
         [joystick4NumPulldown setEnabled:NO];
+        [joystick4InvertPulldown setEnabled:NO];
         [gamepad4ConfigPulldown setEnabled:NO];
         [gamepad4IdentifyButton setEnabled:NO];
         [[joystick1Pulldown itemAtIndex:6] setEnabled:NO];
@@ -1713,6 +1742,7 @@ static Preferences *sharedInstance = nil;
         switch([[displayedValues objectForKey:Joystick4Type] intValue])
         {
             case 0:
+                [joystick4InvertPulldown setEnabled:YES];
                 [[joystick4NumPulldown itemAtIndex:0] setTitle:@"Stick 1"];
                 [[joystick4NumPulldown itemAtIndex:1] setTitle:@"Stick 2"];
                 [[joystick4NumPulldown itemAtIndex:2] setTitle:@"Stick 3"];
@@ -1762,6 +1792,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
             case 1:
+                [joystick4InvertPulldown setEnabled:NO];
                 [[joystick4NumPulldown itemAtIndex:0] setTitle:@"Hat 1"];
                 [[joystick4NumPulldown itemAtIndex:1] setTitle:@"Hat 2"];
                 [[joystick4NumPulldown itemAtIndex:2] setTitle:@"Hat 3"];
@@ -1811,6 +1842,7 @@ static Preferences *sharedInstance = nil;
                     }
                 break;
            case 2:
+                [joystick4InvertPulldown setEnabled:NO];
                 [[joystick4NumPulldown itemAtIndex:0] setTitle:@"-----"];
                 [[joystick4NumPulldown itemAtIndex:1] setTitle:@"-----"];
                 [[joystick4NumPulldown itemAtIndex:2] setTitle:@"-----"];
@@ -3150,6 +3182,67 @@ static Preferences *sharedInstance = nil;
             break;
         }
 
+    switch([joystick1InvertPulldown indexOfSelectedItem]) {
+        case 0:
+        default:
+            [displayedValues setObject:zero forKey:Joystick1Invert];
+            break;
+        case 1:
+            [displayedValues setObject:one forKey:Joystick1Invert];
+            break;
+        case 2:
+            [displayedValues setObject:two forKey:Joystick1Invert];
+            break;
+        case 3:
+            [displayedValues setObject:three forKey:Joystick1Invert];
+            break;
+        }
+    switch([joystick2InvertPulldown indexOfSelectedItem]) {
+        case 0:
+        default:
+            [displayedValues setObject:zero forKey:Joystick2Invert];
+            break;
+        case 1:
+            [displayedValues setObject:one forKey:Joystick2Invert];
+            break;
+        case 2:
+            [displayedValues setObject:two forKey:Joystick2Invert];
+            break;
+        case 3:
+            [displayedValues setObject:three forKey:Joystick2Invert];
+            break;
+        }
+    switch([joystick3InvertPulldown indexOfSelectedItem]) {
+        case 0:
+        default:
+            [displayedValues setObject:zero forKey:Joystick3Invert];
+            break;
+        case 1:
+            [displayedValues setObject:one forKey:Joystick3Invert];
+            break;
+        case 2:
+            [displayedValues setObject:two forKey:Joystick3Invert];
+            break;
+        case 3:
+            [displayedValues setObject:three forKey:Joystick3Invert];
+            break;
+        }
+    switch([joystick4InvertPulldown indexOfSelectedItem]) {
+        case 0:
+        default:
+            [displayedValues setObject:zero forKey:Joystick4Invert];
+            break;
+        case 1:
+            [displayedValues setObject:one forKey:Joystick4Invert];
+            break;
+        case 2:
+            [displayedValues setObject:two forKey:Joystick4Invert];
+            break;
+        case 3:
+            [displayedValues setObject:three forKey:Joystick4Invert];
+            break;
+        }
+
     [self updateJoyNumMenus];
 
     switch([joystick1NumPulldown indexOfSelectedItem]) {
@@ -4319,6 +4412,10 @@ static Preferences *sharedInstance = nil;
   prefs->joystick2Type = [[curValues objectForKey:Joystick2Type] intValue];
   prefs->joystick3Type = [[curValues objectForKey:Joystick3Type] intValue];
   prefs->joystick4Type = [[curValues objectForKey:Joystick4Type] intValue];
+  prefs->joystick1Invert = [[curValues objectForKey:Joystick1Invert] intValue];
+  prefs->joystick2Invert = [[curValues objectForKey:Joystick2Invert] intValue];
+  prefs->joystick3Invert = [[curValues objectForKey:Joystick3Invert] intValue];
+  prefs->joystick4Invert = [[curValues objectForKey:Joystick4Invert] intValue];
   if ([[curValues objectForKey:Joystick1MultiMode] boolValue] == NO)
     prefs->joystick1Num = [[curValues objectForKey:Joystick1Num] intValue];
   else
@@ -5822,6 +5919,10 @@ static Preferences *sharedInstance = nil;
     getIntDefault(Joystick2Type);
     getIntDefault(Joystick3Type);
     getIntDefault(Joystick4Type);
+    getIntDefault(Joystick1Invert);
+    getIntDefault(Joystick2Invert);
+    getIntDefault(Joystick3Invert);
+    getIntDefault(Joystick4Invert);
     getIntDefault(Joystick1Num);
     getIntDefault(Joystick2Num);
     getIntDefault(Joystick3Num);
@@ -6135,6 +6236,10 @@ static Preferences *sharedInstance = nil;
     setIntDefault(Joystick2Type);
     setIntDefault(Joystick3Type);
     setIntDefault(Joystick4Type);
+    setIntDefault(Joystick1Invert);
+    setIntDefault(Joystick2Invert);
+    setIntDefault(Joystick3Invert);
+    setIntDefault(Joystick4Invert);
     setIntDefault(Joystick1Num);
     setIntDefault(Joystick2Num);
     setIntDefault(Joystick3Num);
@@ -6429,6 +6534,10 @@ static Preferences *sharedInstance = nil;
     setConfig(Joystick2Type);
     setConfig(Joystick3Type);
     setConfig(Joystick4Type);
+    setConfig(Joystick1Invert);
+    setConfig(Joystick2Invert);
+    setConfig(Joystick3Invert);
+    setConfig(Joystick4Invert);
     setConfig(Joystick1Num);
     setConfig(Joystick2Num);
     setConfig(Joystick3Num);
@@ -6829,6 +6938,10 @@ static Preferences *sharedInstance = nil;
     getConfig(Joystick2Num);
     getConfig(Joystick3Num);
     getConfig(Joystick4Num);
+    getConfig(Joystick1Invert);
+    getConfig(Joystick2Invert);
+    getConfig(Joystick3Invert);
+    getConfig(Joystick4Invert);
     getConfig(CX85Enabled);
     getConfig(CX85Port);
     getConfig(GamepadConfigArray);

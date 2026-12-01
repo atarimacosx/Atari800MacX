@@ -228,6 +228,10 @@
 #define Joystick2Autofire @"Joystick2Autofire"
 #define Joystick3Autofire @"Joystick3Autofire"
 #define Joystick4Autofire @"Joystick4Autofire"
+#define Joystick1Invert @"Joystick1Invert"
+#define Joystick2Invert @"Joystick2Invert"
+#define Joystick3Invert @"Joystick3Invert"
+#define Joystick4Invert @"Joystick4Invert"
 #define MouseDevice @"MouseDevice"
 #define MouseSpeed @"MouseSpeed"
 #define MouseMinVal @"MouseMinVal"
@@ -547,6 +551,10 @@
     IBOutlet id joystick2NumPulldown;
     IBOutlet id joystick3NumPulldown;
     IBOutlet id joystick4NumPulldown;
+    IBOutlet id joystick1InvertPulldown;
+    IBOutlet id joystick2InvertPulldown;
+    IBOutlet id joystick3InvertPulldown;
+    IBOutlet id joystick4InvertPulldown;
 	IBOutlet id cx85EnabledButton;
 	IBOutlet id cx85PortPulldown;
     IBOutlet id paddlesXAxisOnlyButton;
